@@ -1,0 +1,12 @@
+[deps]
+Nemo = "2edaba10-b0f1-5616-af89-8c11ac63239a"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+ToricManifolds = "f31b12d9-0a6e-4ca8-8f7f-6fd72bd89f31"
+
+[sources]
+ToricManifolds = {path = "packages/ToricManifolds"}
+
+[compat]
+Nemo = "0.58"
+julia = "1.11"

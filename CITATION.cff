@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite the paper given as preferred citation,
+  and the version of the software you used.
+type: software
+title: Toric manifolds of Picard number 4
+authors:
+  - given-names: Suyoung
+    family-names: Choi
+  - given-names: Hyeontae
+    family-names: Jang
+  - given-names: Mathieu
+    family-names: Vallée
+license: MIT
+repository-code: "https://github.com/MVallee1998/toric-manifolds-picard4"
+abstract: >-
+  Julia package that runs the inductive census of toric-colorable seeds of
+  Picard number at most 4. It finds the fanlike seeds with all their complete
+  non-singular fans and the minimally non-fanlike seeds with certificates, all
+  in exact arithmetic, and checks the claims of the paper "Complete
+  non-singular toric varieties with Picard number 4" against the census.
+keywords:
+  - toric manifolds
+  - toric varieties
+  - complete non-singular fans
+  - PL spheres
+  - characteristic maps
+  - Julia
+preferred-citation:
+  type: article
+  title: Complete non-singular toric varieties with Picard number 4
+  authors:
+    - given-names: Suyoung
+      family-names: Choi
+    - given-names: Hyeontae
+      family-names: Jang
+    - given-names: Mathieu
+      family-names: Vallée
+  year: 2025
+  doi: "10.48550/arXiv.2504.18134"
+  url: "https://arxiv.org/abs/2504.18134"
